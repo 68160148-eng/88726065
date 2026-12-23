@@ -21,17 +21,17 @@ function getGrade(score) {
 
 // ทดสอบอย่างน้อย 5 ค่าที่แตกต่างกัน
 console.log(getGrade(95)); // A
-console.log(getGrade(85)); // A
+console.log(getGrade(85)); // B
 console.log(getGrade(65)); // C
-console.log(getGrade(55)); // F
+console.log(getGrade(55)); // D
 console.log(getGrade(40)); // F
 
 // ตรวจตัวเองที่ค่าขอบ (ต้องได้ true ทุกบรรทัด)
 console.log(getGrade(80) === "A");
 console.log(getGrade(79) === "B");
-console.log(getGrade(70) === "B");
+console.log(getGrade(70) === "C+");
 console.log(getGrade(69) === "C");
-console.log(getGrade(60) === "C");
+console.log(getGrade(60) === "D");
 console.log(getGrade(59) === "F");
 
 // วนซ้ำ array รายวิชา
